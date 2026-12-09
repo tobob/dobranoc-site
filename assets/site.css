@@ -131,7 +131,8 @@ section.band{padding:72px 0}
 @media (min-width:1000px){.phones{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible;margin:0;padding:0;gap:22px}.phones li{max-width:none}.phones li:nth-child(even){margin-top:46px}}
 .phone{position:relative;border-radius:34px;padding:7px;background:linear-gradient(160deg,#5A4E6B,#2F2A38);box-shadow:0 0 0 1px rgba(240,232,248,.18),0 20px 50px rgba(30,26,38,.45),0 0 60px rgba(210,189,232,.16)}
 .phone img,.phone video{width:100%;height:auto;aspect-ratio:480/880;object-fit:cover;object-position:top;border-radius:28px;background:#B9A7D0}
-.phones h3{font-size:1.12rem;margin-top:16px}
+.phones .cap{margin-top:12px;padding:10px 12px 12px;border-radius:18px;background:rgba(46,40,56,.62);border:1px solid var(--panel-line)}
+.phones h3{font-size:1.12rem}
 .phones p{color:var(--muted);font-size:.98rem;margin-top:4px}
 
 /* learn */
@@ -200,4 +201,17 @@ footer span{margin-right:auto}
   .moon{width:66px;right:36px;transform:translate3d(0,calc(74px + var(--sy,0) * -0.42px),0)}
   .owl-spot{margin-top:56px}
   .bubble{left:-12%;top:-20%}
+}
+
+/* text that sits straight on the sky gets a soft local scrim */
+.scrim{display:inline-block;background:rgba(46,40,56,.6);border-radius:14px;padding:8px 12px}
+.swipe{display:none;align-items:center;gap:6px;margin:-14px 0 12px;font-size:.92rem;font-weight:700;color:var(--muted);text-shadow:0 1px 10px rgba(46,40,56,.95)}
+.swipe svg{width:16px;height:16px;animation:nudge 2.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@media (max-width:999px){
+  .swipe{display:flex}
+  .phones{scroll-padding:0 16px;-webkit-mask-image:linear-gradient(90deg,#000 88%,rgba(0,0,0,.35));mask-image:linear-gradient(90deg,#000 88%,rgba(0,0,0,.35))}
+}
+@media (max-width:640px){
+  .head::before{inset:-24px -16px;background:rgba(46,40,56,.55);border-radius:28px;filter:blur(14px)}
 }

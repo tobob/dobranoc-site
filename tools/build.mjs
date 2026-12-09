@@ -89,7 +89,7 @@ const T = {
     bubble: 'Pomożesz mi położyć zwierzątka spać?',
     cue: 'Przewijaj powoli. Robi się ciemniej.',
     eveK: 'Wieczór', eveH: 'Kilka spokojnych minut przed snem',
-    eveP: 'Wieczór trwa około 5–10 minut. Rodzic wybiera, czy krótszy, czy dłuższy. Ma początek, środek i koniec, jak dobra bajka na dobranoc.',
+    eveP: 'Wieczór trwa około 8–10 minut. Rodzic wybiera, czy krótszy, czy dłuższy. Ma początek, środek i koniec, jak dobra bajka na dobranoc.',
     steps: [
       ['Zachód słońca', 'Pan Sowa budzi się w dziupli', 'Słońce chowa się za wzgórze. Sowa przeciąga skrzydła i prosi dziecko o pomoc.'],
       ['Zmierzch', 'Zwierzątka idą spać', 'Owca Edyta wybiera kocyk, kotek szuka swojego miejsca, miś zapala gwiazdki. Każde zwierzątko mówi, jak śpi naprawdę.'],
@@ -98,7 +98,7 @@ const T = {
       ['Dobranoc', 'Wszyscy już śpią', 'Aplikacja też zasypia. Nie pyta „jeszcze raz?”. Wieczór po prostu się kończy.'],
     ],
     gamesK: 'Zabawy', gamesH: 'Łagodne zabawy, bez pośpiechu',
-    gamesP: 'Wszystko da się zrobić jednym palcem i bez czytania. Nie ma punktów, liczników czasu ani złych odpowiedzi.',
+    gamesP: 'Wszystko da się zrobić jednym palcem i bez czytania. Nie ma punktów, liczników czasu ani złych odpowiedzi.', swipe: 'Przesuń w bok, żeby zobaczyć więcej',
     games: [
       ['2-kocyk', 'Otulanie kocykiem', 'Różowy, niebieski czy żółty? Edyta nazywa kolor i zasypia pod kocykiem.', 'Owca Edyta i różowy kocyk'],
       ['sheep-fence', 'Liczenie owieczek', 'Owieczki przeskakują płotek jedna po drugiej. Coraz wolniej.', 'Owieczki skaczą przez płotek na wieczornej łące'],
@@ -161,7 +161,7 @@ const T = {
     bubble: 'Will you help me put the animals to sleep?',
     cue: 'Scroll slowly. It is getting dark.',
     eveK: 'The evening', eveH: 'A few calm minutes before sleep',
-    eveP: 'An evening takes about 5–10 minutes. A grown-up picks a shorter or a longer one. It has a beginning, a middle and an end, like a good bedtime story.',
+    eveP: 'An evening takes about 8–10 minutes. A grown-up picks a shorter or a longer one. It has a beginning, a middle and an end, like a good bedtime story.',
     steps: [
       ['Sunset', 'Mr Owl wakes up in his tree', 'The sun slips behind the hill. Mr Owl stretches his wings and asks the child for help.'],
       ['Dusk', 'The animals get ready for bed', 'Edyta the sheep picks a blanket, the kitten finds its spot, the bear lights up the stars. Each animal tells how it really sleeps.'],
@@ -170,7 +170,7 @@ const T = {
       ['Goodnight', 'Everyone is asleep', 'The app falls asleep too. It never asks “one more?”. The evening simply ends.'],
     ],
     gamesK: 'Games', gamesH: 'Gentle games, no hurry',
-    gamesP: 'Everything works with one finger and without reading. No points, no timers, no wrong answers.',
+    gamesP: 'Everything works with one finger and without reading. No points, no timers, no wrong answers.', swipe: 'Swipe sideways to see more',
     games: [
       ['2-kocyk', 'Tucking in', 'Pink, blue or yellow? Edyta names the colour and falls asleep under her blanket.', 'Edyta the sheep and a pink blanket'],
       ['sheep-fence', 'Counting sheep', 'The sheep jump over the fence one by one. Slower and slower.', 'Sheep jumping over a fence on an evening meadow'],
@@ -291,7 +291,7 @@ function phone(base, g) {
 function home(c) {
   const base = rel(c.lang, 'home');
   const steps = c.steps.map(([time, h, p]) => `<li class="step"><span class="node">${sparkle}</span><div class="card panel"><span class="time">${time}</span><h3>${h}</h3><p>${p}</p></div></li>`).join('\n');
-  const games = c.games.map((g) => `<li class="rv">${phone(base, g)}<h3>${g[1]}</h3><p>${g[2]}</p></li>`).join('\n');
+  const games = c.games.map((g) => `<li class="rv">${phone(base, g)}<div class="cap"><h3>${g[1]}</h3><p>${g[2]}</p></div></li>`).join('\n');
   const learn = c.learn.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('');
   const feats = c.feats.map(([ic, h, p]) => `<div class="feat panel rv"><div class="ic">${ICON[ic]}</div><h3>${h}</h3><p>${p}</p></div>`).join('\n');
   return `${head(c, 'home', base)}
@@ -336,10 +336,11 @@ ${steps}
 <section class="band" id="zabawy" aria-labelledby="games-h">
   <div class="wrap">
     <div class="head rv"><p class="kicker">${c.gamesK}</p><h2 id="games-h">${c.gamesH}</h2><p>${c.gamesP}</p></div>
+    <p class="swipe" aria-hidden="true">${c.swipe} ${ICON.right}</p>
     <ul class="phones">
 ${games}
     </ul>
-    <p class="note">${c.shots}</p>
+    <p class="note scrim">${c.shots}</p>
   </div>
 </section>
 
