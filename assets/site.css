@@ -181,7 +181,9 @@ footer span{margin-right:auto}
 .doc h1{font-size:clamp(2rem,5vw,2.8rem)}
 .doc .updated{color:var(--faint);margin-top:8px;font-size:.95rem}
 .doc .panel{padding:8px 26px 24px;margin-top:24px;max-width:780px}
-.doc h2{font-size:1.25rem;margin:22px 0 6px}
+.doc h2{font-size:1.45rem;margin:22px 0 6px}
+.doc h3{font-size:1.12rem;margin:20px 0 6px}
+.doc strong{color:var(--text)}
 .doc p{color:var(--muted)}
 .doc p+p{margin-top:10px}
 

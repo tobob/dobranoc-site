@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://tobob.github.io/dobranoc-site/';
-const UPDATED = { pl: '9 grudnia 2026', en: 'December 9, 2026' };
+const UPDATED = { pl: '10 grudnia 2026', en: 'December 10, 2026' };
 
 // ---------- shared art (the channel's sleepy moon, Pan Sowa, clouds, icons) ----------
 const MOON_BODY = 'M45.8 18 A34 34 0 1 0 76.5 61.9 A27 27 0 0 1 45.8 18 Z';
@@ -137,14 +137,28 @@ const T = {
     footer: '© 2026 tobob · Pastelki', privacy: 'Prywatność', code: 'Kod aplikacji', siteCode: 'Kod strony',
     news: 'https://pastelki.club/pl/nowosci', apps: 'https://pastelki.club/pl/apps', club: 'https://pastelki.club/pl',
     langName: 'Polski',
-    pTitle: 'Prywatność tej strony', pDesc: 'Ta strona niczego nie zbiera: bez ciasteczek, analityki i formularzy.',
+    pTitle: 'Polityka prywatności', pDesc: 'Aplikacja Dobranoc, zwierzątka nie zbiera, nie wysyła i nie udostępnia żadnych danych. Działa całkowicie offline. Ta strona też niczego nie zbiera.',
     pUpdated: 'Ostatnia aktualizacja',
+    pApp: 'Aplikacja Dobranoc, zwierzątka',
+    privacyApp: [
+      [null, 'Dobranoc, zwierzątka to spokojna aplikacja na dobranoc dla małych dzieci, którą tworzy tobob („my”). Ta polityka opisuje, jak aplikacja obchodzi się z informacjami.'],
+      [null, '<strong>W skrócie:</strong> aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych osobowych. Działa całkowicie offline.'],
+      ['Co zbieramy', 'Nic. Aplikacja nie ma kont ani logowania, reklam, analityki, śledzenia, raportowania awarii ani zewnętrznych bibliotek, które zbierają dane. Nie łączy się z internetem, więc nigdy nie dostajemy żadnych informacji o Tobie, Twoim dziecku ani Twoim urządzeniu.'],
+      ['Co zostaje na urządzeniu', 'Żeby wieczory były urozmaicone, aplikacja zapisuje niewiele danych <strong>tylko na Twoim urządzeniu</strong>: ustawienia ze strefy dorosłych (długość wieczoru, język, muzyka i odgłosy, ruch przy przechylaniu, oszczędny tryb), które zwierzątka dziecko już spotkało, ostatnią krainę i ostatnie zakończenie oraz fakty z dzisiejszego wieczoru (do „Czego dziś się dowiedzieliśmy”). Nie mamy do nich dostępu. „Zacznij od nowa” w strefie dorosłych kasuje spotkane zwierzątka i dzisiejsze fakty, a usunięcie aplikacji kasuje wszystko. Jeśli korzystasz z kopii zapasowej urządzenia (np. iCloud albo Google), tą kopią zarządza Apple albo Google na Twoim koncie, według swoich zasad prywatności.'],
+      ['Czujnik ruchu', 'Ustawienie „Ruch przy przechylaniu” lekko przesuwa niebo, gdy przechylasz urządzenie. Aplikacja czyta wtedy czujnik ruchu na bieżąco, tylko gdy jest otwarta, i niczego z niego nie zapisuje. To ustawienie można wyłączyć; przy systemowym „Ogranicz ruch” jest zawsze wyłączone.'],
+      ['Uprawnienia', 'Aplikacja nie prosi o dostęp do mikrofonu, aparatu, zdjęć, kontaktów ani lokalizacji i nie wysyła powiadomień. Dźwięk wycisza przełącznik wyciszenia i nie gra w tle.'],
+      ['Dzieci', 'Aplikacja jest przeznaczona dla dzieci w wieku 2–6 lat. Ponieważ nie zbiera żadnych danych osobowych, nie potrzebuje i nie prosi o dane dziecka ani rodzica. Ustawienia i wszystkie informacje dla dorosłych są za bramką rodzicielską. Aplikacja nie ma żadnych linków prowadzących poza nią. Stosujemy się do wymagań COPPA, RODO (także art. 8) i brytyjskiego Age Appropriate Design Code.'],
+      ['Firmy trzecie', 'Nie udostępniamy danych nikomu, bo ich nie mamy. Aplikację pobiera się z App Store albo Google Play; informacjami o pobraniu zarządzają Apple i Google według swoich zasad. Obrazki pochodzą z biblioteki Pastelki (pastelki.club) i są wbudowane w aplikację, więc podczas zabawy nic nie jest stamtąd pobierane.'],
+      ['Twoje prawa i usuwanie danych', 'Nie przechowujemy żadnych danych o Tobie, więc po naszej stronie nie ma czego udostępnić, poprawić ani usunąć. Dane zapisane na urządzeniu usuniesz przyciskiem „Zacznij od nowa” albo usuwając aplikację.'],
+      ['Zmiany', 'Jeśli aplikacja kiedyś zmieni sposób obchodzenia się z informacjami, zaktualizujemy tę stronę i datę powyżej przed wydaniem takiej wersji.'],
+      ['Kontakt', 'tobob: <a href="https://github.com/tobob/dobranoc/issues">github.com/tobob/dobranoc/issues</a>.'],
+    ],
+    pSite: 'Ta strona',
     privacyBody: [
-      [null, 'Ta strona zapowiada aplikację Dobranoc, zwierzątka, którą tworzy tobob („my”). Aplikacja jest w przygotowaniu. W skrócie: strona niczego nie zbiera.'],
+      [null, 'Ta strona przedstawia aplikację Dobranoc, zwierzątka. W skrócie: strona niczego nie zbiera.'],
       ['Co zbieramy', 'Nic. Strona nie używa ciasteczek, analityki, śledzenia, formularzy ani zapisu w przeglądarce. Nie zbieramy adresów e-mail. Wszystkie pliki, także czcionka Nunito, leżą na tej stronie, więc przeglądarka nie łączy się z innymi serwisami.'],
       ['Hosting', 'Stronę udostępnia GitHub Pages. GitHub może technicznie zapisywać adres IP odwiedzających w logach serwera, według <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">polityki prywatności GitHub</a>. My tych logów nie dostajemy.'],
       ['Linki', 'Linki do pastelki.club i do kanału YouTube @pastelki-maluchy otwierają inne strony. Obowiązują tam ich własne zasady prywatności.'],
-      ['Aplikacja', 'Polityka prywatności aplikacji pojawi się tutaj przed jej wydaniem. Plan jest prosty: aplikacja działa offline, nie ma kont i nie zbiera danych.'],
       ['Kontakt', 'Pytania i uwagi: <a href="https://github.com/tobob/dobranoc-site/issues">github.com/tobob/dobranoc-site/issues</a>.'],
     ],
     back: 'Wróć do strony głównej',
@@ -209,14 +223,28 @@ const T = {
     footer: '© 2026 tobob · Pastelki', privacy: 'Privacy', code: 'App source code', siteCode: 'Site source code',
     news: 'https://pastelki.club/en/nowosci', apps: 'https://pastelki.club/en/apps', club: 'https://pastelki.club/en',
     langName: 'English',
-    pTitle: 'Privacy of this site', pDesc: 'This site collects nothing: no cookies, no analytics, no forms.',
+    pTitle: 'Privacy policy', pDesc: 'The Dobranoc, zwierzątka app does not collect, send or share any data. It works completely offline. This site collects nothing either.',
     pUpdated: 'Last updated',
+    pApp: 'The Dobranoc, zwierzątka app',
+    privacyApp: [
+      [null, 'Dobranoc, zwierzątka (Goodnight, little animals) is a calm bedtime app for young children, made by tobob (“we”). This policy explains how the app handles information.'],
+      [null, '<strong>Short version:</strong> the app does not collect, send or share any personal data. It works completely offline.'],
+      ['What we collect', 'Nothing. The app has no accounts or sign-in, no advertising, no analytics, no tracking, no crash reporting and no third-party libraries that collect data. It makes no internet connections, so we never receive any information about you, your child or your device.'],
+      ['What stays on the device', 'To keep the evenings varied, the app saves a small amount of data <strong>only on your device</strong>: the settings from the grown-ups’ area (evening length, language, music and sound effects, move with tilt, low-power mode), which animals your child has met, the last land and the last ending, and tonight’s facts (for “What we learned tonight”). We can’t access it. “Start over” in the grown-ups’ area clears the animals met and tonight’s facts, and deleting the app deletes everything. If you use your device’s own backup (for example iCloud or Google backup), that copy is managed by Apple or Google under your account and their privacy policies.'],
+      ['Motion sensor', 'The “Move with tilt” setting shifts the sky slightly when you tilt the device. While the app is open, it reads the motion sensor in real time and stores nothing from it. You can switch it off, and it is always off with the system’s Reduce Motion setting.'],
+      ['Permissions', 'The app doesn’t ask for access to your microphone, camera, photos, contacts or location, and doesn’t send notifications. Its sound follows the silent switch and never plays in the background.'],
+      ['Children', 'The app is designed for children aged 2–6. Because it collects no personal information, it doesn’t need, and doesn’t ask for, a child’s or parent’s personal details. The settings and all information for adults are behind a parental gate. The app has no links that lead out of it. We follow the requirements of the Children’s Online Privacy Protection Act (COPPA), the GDPR (including Article 8) and the UK Age Appropriate Design Code.'],
+      ['Third parties', 'We don’t share data with anyone, because we don’t have any. The app is downloaded through the App Store or Google Play; Apple and Google handle download information under their own privacy policies. The pictures come from the Pastelki library (pastelki.club) and are built into the app, so nothing is downloaded from there while your child plays.'],
+      ['Your rights and deletion', 'As we hold no data about you, there is nothing to access, correct or delete on our side. To remove the data stored on your device, use “Start over” or delete the app.'],
+      ['Changes', 'If the app ever changes how it handles information, we’ll update this page and the date above before releasing that version.'],
+      ['Contact', 'tobob: <a href="https://github.com/tobob/dobranoc/issues">github.com/tobob/dobranoc/issues</a>.'],
+    ],
+    pSite: 'This site',
     privacyBody: [
-      [null, 'This site announces Dobranoc, zwierzątka (Goodnight, little animals), an app made by tobob (“we”). The app is in development. In short: this site collects nothing.'],
+      [null, 'This site presents the Dobranoc, zwierzątka (Goodnight, little animals) app. In short: this site collects nothing.'],
       ['What we collect', 'Nothing. The site uses no cookies, analytics, tracking, forms or browser storage. We do not collect email addresses. Every file, including the Nunito font, is served from this site, so your browser does not contact other services.'],
       ['Hosting', 'The site is hosted on GitHub Pages. GitHub may technically log visitors’ IP addresses in server logs, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We do not receive those logs.'],
       ['Links', 'Links to pastelki.club and to the YouTube channel @pastelki-maluchy open other sites. Their own privacy rules apply there.'],
-      ['The app', 'The app’s privacy policy will appear here before it is released. The plan is simple: the app works offline, has no accounts and collects no data.'],
       ['Contact', 'Questions and feedback: <a href="https://github.com/tobob/dobranoc-site/issues">github.com/tobob/dobranoc-site/issues</a>.'],
     ],
     back: 'Back to the home page',
@@ -397,7 +425,9 @@ ${footer(c, base)}
 
 function privacy(c) {
   const base = rel(c.lang, 'privacy');
-  const body = c.privacyBody.map(([h, p]) => (h ? `<h2>${h}</h2>` : '') + `<p>${p}</p>`).join('\n');
+  const list = (rows) => rows.map(([h, p]) => (h ? `<h3>${h}</h3>` : '') + `<p>${p}</p>`).join('\n');
+  // the app's policy first (the App Store / Google Play privacy policy URL points here), then this site's
+  const body = `<h2 id="app">${c.pApp}</h2>\n${list(c.privacyApp)}\n</div>\n<div class="panel">\n<h2 id="site">${c.pSite}</h2>\n${list(c.privacyBody)}`;
   return `${head(c, 'privacy', base)}
 <body>
 <a class="skip" href="#main">${c.skip}</a>
