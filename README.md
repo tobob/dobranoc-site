@@ -8,7 +8,7 @@ Live: https://tobob.github.io/dobranoc-site/ (Polish, default) · https://tobob.
 | | Polish | English |
 |---|---|---|
 | Teaser | `/` | `/en/` |
-| Privacy of this site | `/privacy/` | `/en/privacy/` |
+| Privacy policy (the app, then this site; the App Store privacy URL) | `/privacy/` | `/en/privacy/` |
 
 ## How it works
 
